@@ -1,0 +1,8 @@
+{
+  "name": "YouTube Live Stream & Audio Recorder2",
+  "description": "An application to record your screen or audio. Capture YouTube live streams, application windows, or record voice notes from your microphone. The output is processed in your browser and can be downloaded directly.",
+  "requestFramePermissions": [
+    "display-capture",
+    "microphone"
+  ]
+}
